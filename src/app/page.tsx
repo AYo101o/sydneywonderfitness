@@ -58,7 +58,7 @@ export default function SidneyWonderLanding() {
         <meta name="author" content="Sidney Wonder" />
         <meta name="robots" content="index, follow" />
       </Head>
-      <div className="min-h-screen bg-[#333333] text-[#e4e6fa] selection:bg-[#a4863d]/30 selection:text-white">
+      <div className="min-h-screen bg-[#333333] text-[#e4e6fa] selection:bg-[#a4863d]/30 selection:text-white overflow-x-hidden">
         {/* NAVBAR */}
         <header
           className={`fixed inset-x-0 top-0 z-50 transition-all ${
